@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "sfs.warp-bubble-test",
+  "name": "Warp Bubble Test (Charon)",
+  "version": "0.9.4",
+  "description": "Ship model: Project Charon: Heavy Frigate by Kado3D. The frigate teleports in through the warp shaders and holds over the beacon with anti-air turrets. The test runs in solo missions.",
+  "gameplay": true,
+  "code": {
+    "dll": "warp_bubble_test.dll",
+    "sdk": 17
+  }
+}

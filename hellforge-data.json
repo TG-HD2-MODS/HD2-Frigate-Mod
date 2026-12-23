@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "patches": [
+    {
+      "package": "sfs/warp_bubble_test/shaders",
+      "load": "session",
+      "resources": [
+        { "shader": "transparent", "name": "sfs/warp_bubble_test/bubble_core", "dxbc": "shaders/warp_bubble_core.dxbc", "mesh": { "obj": "models/sphere.obj" } },
+        { "shader": "refract", "name": "sfs/warp_bubble_test/lens", "dxbc": "shaders/warp_lens.dxbc", "mesh": { "obj": "models/sphere.obj" } },
+        { "shader": "transparent", "name": "sfs/warp_bubble_test/ring", "dxbc": "shaders/warp_ring.dxbc", "mesh": { "obj": "models/ring.obj" } },
+        { "shader": "transparent", "name": "sfs/warp_bubble_test/beam", "dxbc": "shaders/warp_beam.dxbc", "mesh": { "obj": "models/beam.obj" } },
+        { "shader": "transparent", "name": "sfs/warp_bubble_test/engine_glow", "dxbc": "shaders/warp_engine_glow.dxbc", "mesh": { "obj": "models/engine_glow.obj" } }
+      ]
+    },
+    {
+      "archives": ["dbd9381f9ea9788f", "047c26f2f11d253e"],
+      "resources": [
+        { "texture": "textures/frigate_data.png", "name": "sfs/warp_bubble_test/frigate/base_data", "format": "bc3" },
+        { "texture": ["textures/frigate_zones_0.png", "textures/frigate_zones_1.png"], "name": "sfs/warp_bubble_test/frigate/id_masks", "format": "rgba8" },
+        { "type": "texture", "copy": "0xBABD338977FAA2FF", "name": "sfs/warp_bubble_test/frigate/lut",
+          "lut": { "zonesFrom": 0, "rows": {
+            "0": { "0": [0.11, 0.115, 0.12] },
+            "1": { "0": [0.025, 0.025, 0.028] },
+            "2": { "0": [0.80, 0.55, 0.03] },
+            "3": { "0": [0.26, 0.27, 0.28] },
+            "4": { "0": [0.06, 0.06, 0.065] },
+            "5": { "0": [0.015, 0.015, 0.018] } } } },
+        { "type": "material", "copy": "0x7F112ACD09A5E523", "name": "sfs/warp_bubble_test/frigate/m_hull",
+          "replace": [{ "from": "0xBABD338977FAA2FF", "to": "sfs/warp_bubble_test/frigate/lut" }],
+          "textures": { "base_data": "sfs/warp_bubble_test/frigate/base_data", "id_masks_array": "sfs/warp_bubble_test/frigate/id_masks" } },
+        { "model": "models/frigate.glb", "name": "sfs/warp_bubble_test/frigate",
+          "materials": { "Hull": "sfs/warp_bubble_test/frigate/m_hull" } }
+      ]
+    }
+  ]
+}
