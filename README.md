@@ -13,7 +13,7 @@ It replaces the public Warp Bubble Test (same mod id): use one or the other.
 4. Anti-air: on an Automaton mission with gunships or dropships about (or Illuminate, for Stingrays and Watchers), its two
    deck turrets fire Rocket Sentry rockets at the nearest flyer within 450 m while it holds.
 
-Log: `logs\sessions\<session>\game\mod-sfs.warp-bubble-test.log`.
+Log: `logs\sessions\<session>\game\mod-sfs.warp-bubble-test.log`. HellForge's logs show your time zone, and some of its session files show your Windows user name in folder paths. Take both out before you post them in public.
 
 ## What was changed on the model (`tools/make_charon.py`)
 
